@@ -1,0 +1,159 @@
+/* brisaIN · calma por dentro — hoja de estilos única */
+:root {
+  --mar: #1f4e5f;        /* azul profundo */
+  --brisa: #5fa8a8;      /* verde agua */
+  --arena: #f6f1e9;      /* fondo cálido */
+  --blanco: #ffffff;
+  --coral: #e0785a;      /* acento del IN */
+  --texto: #2b3438;
+  --suave: #5d6b70;
+  --borde: #e2dbcf;
+  --radio: 14px;
+  --ancho: 980px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  background: var(--arena);
+  color: var(--texto);
+  line-height: 1.65;
+  font-size: 17px;
+}
+
+a { color: var(--mar); }
+a:hover { color: var(--coral); }
+
+/* ---------- Cabecera y logo ---------- */
+header {
+  background: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+  position: sticky; top: 0; z-index: 10;
+}
+.barra {
+  max-width: var(--ancho); margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 20px; gap: 16px; flex-wrap: wrap;
+}
+.logo {
+  text-decoration: none; display: flex; align-items: baseline; gap: 2px;
+  font-size: 30px; letter-spacing: -0.5px; line-height: 1;
+}
+.logo .brisa { font-weight: 300; color: var(--brisa); }
+.logo .in {
+  font-weight: 800; color: var(--blanco); background: var(--coral);
+  font-size: 0.72em; padding: 3px 6px 2px; border-radius: 6px;
+  margin-left: 3px; letter-spacing: 1px; position: relative; top: -2px;
+}
+.logo small {
+  font-size: 13px; color: var(--suave); margin-left: 10px; font-weight: 400;
+  letter-spacing: 0;
+}
+nav ul { list-style: none; display: flex; gap: 6px; flex-wrap: wrap; }
+nav a {
+  text-decoration: none; padding: 7px 12px; border-radius: 999px;
+  font-size: 15px; color: var(--mar);
+}
+nav a:hover, nav a[aria-current="page"] { background: var(--arena); color: var(--mar); }
+nav a[aria-current="page"] { font-weight: 600; }
+
+/* ---------- Estructura ---------- */
+main { max-width: var(--ancho); margin: 0 auto; padding: 36px 20px 60px; }
+section { margin-bottom: 42px; }
+h1 { font-size: 34px; color: var(--mar); line-height: 1.2; margin-bottom: 14px; }
+h2 { font-size: 25px; color: var(--mar); margin-bottom: 12px; }
+h3 { font-size: 19px; color: var(--mar); margin: 18px 0 6px; }
+p { margin-bottom: 12px; }
+ul.lista, ol.lista { margin: 6px 0 14px 22px; }
+ul.lista li, ol.lista li { margin-bottom: 6px; }
+.entradilla { font-size: 19px; color: var(--suave); max-width: 720px; }
+
+/* ---------- Portada ---------- */
+.portada {
+  background: linear-gradient(135deg, #e3f1ef 0%, #f6f1e9 70%);
+  border-radius: var(--radio); padding: 46px 34px; margin-bottom: 40px;
+  border: 1px solid var(--borde);
+}
+.portada h1 { font-size: 40px; }
+.boton {
+  display: inline-block; background: var(--mar); color: var(--blanco);
+  text-decoration: none; padding: 11px 22px; border-radius: 999px;
+  font-weight: 600; margin-top: 10px; border: none; cursor: pointer; font-size: 16px;
+}
+.boton:hover { background: var(--coral); color: var(--blanco); }
+.boton.claro { background: var(--blanco); color: var(--mar); border: 1px solid var(--borde); }
+
+/* ---------- Tarjetas ---------- */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.tarjeta {
+  background: var(--blanco); border: 1px solid var(--borde);
+  border-radius: var(--radio); padding: 22px;
+}
+.tarjeta h3 { margin-top: 0; }
+.tarjeta .icono { font-size: 28px; display: block; margin-bottom: 6px; }
+
+/* ---------- Avisos ---------- */
+.aviso {
+  background: #fff4ef; border-left: 5px solid var(--coral);
+  padding: 16px 20px; border-radius: 8px; margin: 18px 0;
+}
+.nota {
+  background: #eaf4f3; border-left: 5px solid var(--brisa);
+  padding: 16px 20px; border-radius: 8px; margin: 18px 0;
+}
+
+/* ---------- Tabla ---------- */
+.tabla-envoltorio { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--blanco); border-radius: var(--radio); overflow: hidden; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--borde); vertical-align: top; font-size: 15.5px; }
+th { background: var(--mar); color: var(--blanco); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+
+/* ---------- Guía de respiración ---------- */
+.respira {
+  background: var(--blanco); border: 1px solid var(--borde); border-radius: var(--radio);
+  padding: 28px; text-align: center;
+}
+.circulo-zona { height: 230px; display: flex; align-items: center; justify-content: center; }
+.circulo {
+  width: 90px; height: 90px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #9fd3cf, var(--brisa));
+  box-shadow: 0 0 0 12px rgba(95,168,168,0.15);
+  transition: transform 4s ease-in-out;
+}
+.fase { font-size: 22px; font-weight: 600; color: var(--mar); min-height: 34px; }
+.contador { color: var(--suave); font-size: 15px; min-height: 24px; }
+
+/* ---------- Fuentes ---------- */
+.fuentes li { margin-bottom: 10px; }
+.fuentes .tipo { font-size: 13px; color: var(--suave); }
+
+/* ---------- Pie ---------- */
+footer {
+  background: var(--mar); color: #d9e7ea; font-size: 14.5px;
+}
+footer .dentro { max-width: var(--ancho); margin: 0 auto; padding: 26px 20px; }
+footer a { color: #ffffff; }
+footer p { margin-bottom: 6px; }
+
+/* ---------- Móvil ---------- */
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  h1, .portada h1 { font-size: 28px; }
+  .portada { padding: 30px 20px; }
+  .logo { font-size: 26px; }
+  .logo small { display: none; }
+  nav a { padding: 6px 9px; font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .circulo { transition: none; }
+}
+
+/* Utilidades (sustituyen a estilos en línea, para la política de seguridad) */
+.sin-margen { margin-top: 0; }
+.tras-tabla { margin-top: 12px; }
+.lista-privacidad li { margin-bottom: 8px; }
