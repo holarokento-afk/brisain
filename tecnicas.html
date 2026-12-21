@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Técnicas para calmarte · brisaIN</title>
+  <meta name="description" content="Respiración diafragmática, relajación muscular progresiva de Jacobson y atención plena explicadas paso a paso, con una guía de respiración de un minuto.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="barra">
+    <a class="logo" href="index.html" aria-label="brisaIN, inicio"><span class="brisa">brisa</span><span class="in">IN</span><small>calma por dentro</small></a>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ansiedad.html">¿Qué es la ansiedad?</a></li>
+        <li><a href="tecnicas.html" aria-current="page">Técnicas</a></li>
+        <li><a href="bienestar-digital.html">Bienestar digital y fuentes</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h1>Tres técnicas para calmarte</h1>
+    <p class="entradilla">Ninguna técnica funciona igual para todo el mundo. Prueba las tres, quédate con la que mejor te vaya y practícala cuando estés tranquilo: así te saldrá sola cuando la necesites.</p>
+  </section>
+
+  <section id="respiracion">
+    <h2>1. Respiración diafragmática</h2>
+    <p>Cuando estamos nerviosos respiramos rápido y con la parte alta del pecho. Respirar despacio y con el abdomen manda al cuerpo la señal contraria: que no hay peligro. Hay estudios que relacionan esta práctica con menos estrés y mejor atención.</p>
+    <ol class="lista">
+      <li>Siéntate cómodo o túmbate. Pon una mano en el pecho y otra en la tripa.</li>
+      <li>Coge aire por la nariz durante unos 4 segundos, notando cómo sube la mano de la tripa (la del pecho casi no se mueve).</li>
+      <li>Suelta el aire despacio por la boca durante unos 6 segundos.</li>
+      <li>Repite durante uno o dos minutos. Lo importante es que la salida del aire sea más larga que la entrada.</li>
+    </ol>
+
+    <div class="respira" id="respira">
+      <h3 class="sin-margen">Guía de 1 minuto</h3>
+      <p>Sigue el círculo: crece cuando inspiras y se encoge cuando sueltas el aire.</p>
+      <div class="circulo-zona"><div class="circulo" id="circulo"></div></div>
+      <div class="fase" id="fase" aria-live="polite">Pulsa «Empezar» cuando estés listo</div>
+      <div class="contador" id="contador"></div>
+      <button class="boton" id="botonRespira" type="button">Empezar</button>
+    </div>
+  </section>
+
+  <section id="jacobson">
+    <h2>2. Relajación muscular progresiva (Jacobson)</h2>
+    <p>La ansiedad tensa los músculos sin que nos demos cuenta. Esta técnica, creada por el médico Edmund Jacobson, consiste en <strong>tensar un grupo de músculos unos segundos y luego soltarlo</strong>, para aprender a notar la diferencia entre tensión y relajación.</p>
+    <ol class="lista">
+      <li>Busca un sitio tranquilo y respira despacio un par de veces.</li>
+      <li>Aprieta los puños con fuerza durante 5 segundos… y suéltalos de golpe. Nota durante 10 a 15 segundos cómo se relajan.</li>
+      <li>Haz lo mismo, por orden, con brazos, hombros (súbelos hacia las orejas), cara (arruga la frente y aprieta los ojos), abdomen, piernas y pies.</li>
+      <li>Al terminar, quédate un minuto notando el cuerpo entero suelto.</li>
+    </ol>
+    <div class="nota">Lleva unos 10 a 15 minutos. Si tienes alguna lesión o dolor, no aprietes esa zona.</div>
+  </section>
+
+  <section id="atencion-plena">
+    <h2>3. Atención plena (mindfulness) básica</h2>
+    <p>La ansiedad vive en el futuro: «¿y si sale mal?». La atención plena consiste en traer la atención <strong>al momento presente</strong>, sin juzgar lo que pasa. Un ejercicio sencillo para cuando la cabeza va a mil es el <strong>5-4-3-2-1</strong>:</p>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>5 cosas</h3><p>que puedes <strong>ver</strong> a tu alrededor.</p></div>
+      <div class="tarjeta"><h3>4 cosas</h3><p>que puedes <strong>tocar</strong> (la silla, tu ropa…).</p></div>
+      <div class="tarjeta"><h3>3 cosas</h3><p>que puedes <strong>oír</strong>.</p></div>
+      <div class="tarjeta"><h3>2 cosas</h3><p>que puedes <strong>oler</strong>.</p></div>
+      <div class="tarjeta"><h3>1 cosa</h3><p>que puedes <strong>saborear</strong>.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Resumen rápido</h2>
+    <div class="tabla-envoltorio">
+      <table>
+        <thead><tr><th>Técnica</th><th>Tiempo</th><th>Mejor para…</th><th>Dónde hacerla</th></tr></thead>
+        <tbody>
+          <tr><td>Respiración diafragmática</td><td>1 a 3 min</td><td>Bajar los nervios en el momento</td><td>En cualquier sitio, incluso antes de un examen</td></tr>
+          <tr><td>Relajación de Jacobson</td><td>10 a 15 min</td><td>Soltar la tensión acumulada del día</td><td>En casa, sentado o tumbado</td></tr>
+          <tr><td>Atención plena 5-4-3-2-1</td><td>2 a 5 min</td><td>Cortar el bucle de pensamientos</td><td>En cualquier sitio</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="aviso">
+    Estas técnicas ayudan a manejar la ansiedad del día a día, pero <strong>no sustituyen un tratamiento</strong>. Si la ansiedad no mejora, consulta con un profesional.
+  </div>
+</main>
+
+<footer>
+  <div class="dentro">
+    <p><strong>brisaIN</strong> · Proyecto académico de la asignatura Competencia Digital (UEMC), curso 2026-2027.</p>
+    <p>Web anónima: sin cookies, sin formularios y sin recogida de datos. <a href="politica-privacidad.html">Política de privacidad</a> · Textos propios bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener noreferrer">CC BY-NC 4.0</a>.</p>
+  </div>
+</footer>
+
+<script src="respira.js"></script>
+</body>
+</html>
